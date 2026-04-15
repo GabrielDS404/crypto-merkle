@@ -1,0 +1,13 @@
+{
+  "root": "1193dbb7bb8ca13b902b0dad182f72a7d5780a4860025720dbb0f6c3fa774ca6",
+  "proof": [
+    {
+      "position": "left",
+      "hash": "d4e8973e04e657a4c6166748380356dcecd142b56137bd3a9e6d0d75744a1482"
+    },
+    {
+      "position": "right",
+      "hash": "99db7b1658f4d63e589d513552cdb050a11a3f379dde4a9c46d1dd7cfd0cc39e"
+    }
+  ]
+}

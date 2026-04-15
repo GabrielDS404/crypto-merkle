@@ -1,0 +1,4 @@
+# Bibliotecas nativas utilizadas:
+# - hashlib
+# - json
+# - sys
